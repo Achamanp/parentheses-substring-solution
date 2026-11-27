@@ -39,6 +39,7 @@ public class LongestValidParenthesesSolver {
         System.out.println("Output: " + solver.longestValidParentheses(")()())"));
         System.out.println();
 
+
         System.out.println("Input: \"\"");
         System.out.println("Output: " + solver.longestValidParentheses(""));
         System.out.println();
